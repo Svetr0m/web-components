@@ -1,0 +1,6 @@
+task-list {
+  display: block;
+  max-width: 560px;
+  margin: 40px auto;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
